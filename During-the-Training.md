@@ -1,4 +1,5 @@
-# Setup the training room
+# Before the training starts
+## Setup the training room
 Create the following charts to collect feedback
 * Agenda
 * Parking Lot
@@ -8,5 +9,10 @@ Create the following charts to collect feedback
 <img src="https://lh3.googleusercontent.com/9oeWFNJze3lDLw2m5RFplMU7kYPR0rR6XcOtChA3BHBoFJLptOA2AbWEJVN2nG3xeTjMVWMohebwEyiC9XBMdgdi5w6gdzWobnk5q8cH0lq3RttIF2PFz1IQJpvkrJ6e2VTteZqEGIodSGtTMxGFlo5QeDom6ALtpdWDzOw-XYz0NGY7Ikk7vU5uf-Gqyk-oKzMmjSD5uYogNCBtO2fEc1cYzL84SG4vZQvB7vLIsq2A_f9Q2TKdL6nMfQdeHEJNAFHDaCWhmRpXev7WPJq_zc27dCkZ6-b8WLtfeVjOSwIHc3cbsFR3t1HVR2E-eWWFTk2203zqZcXIjM4wptXb6v0CFoSktfnYY8q2BQsYwdnnLX-6pILYk6PlTWY3B500-IJyBV11pLRcGs79vzBJ2havcF0tRXpVzTwXgq8BCPT-DxBdyttfcwpSe1DO8oVP7zVA9ZjiN4f46hxBtwbbRl8H2eoYgL3IA1_urDfICscjR7CQvuJvik7XcVPTbJrl7cR0-91PlcuClftAP8KcU3m0vpydNYyF9HA1BQxGLVEsFbG8LHbrID7leeKTc-PlAK9Yg6J7btzflhgmJl_IC-7424QbhYI=w688-h917-no" width="300px" />
 <img src="https://lh3.googleusercontent.com/cNznxEZNLpWgCL-x-LEMK8B-4u0SAZUX4KIRLyeOx7D3rngAHdn_usS1Dds3Czgag0iyqcU8LdbZdsEAizsO80vcYn-fyHQtZWI0o20eUahlFcZ3iQSjt5IwK3wdoiZeCDD5hIS0pbVj9bawRDZJIJ_MyoxGWI6SMuZ8F7-ZPI-P9_SNisq_bFph5gSyFp7hOx_iFRRgfxhDizhYxkA8h8IEerRX7tzMwF9K2kLGiKj0jGpfTjtb1eBpzRDpTvNp4FID7LnWdCZPDqgnbtF8l7kBpphoOQ76ofhRLJEgWIAJft37dNxP4Ay-BVG1CwSSkyQAtSyjzkRqp7ZdKkWNGckQ_MYtNGc2FQ4s9BqSgGngrOm3k90H1woSOY-UOFEGQl-rxZmzMa35pQ1oiYiJTBuwtIduXKDbazOu8XcPZLsIpaHbrdc8ZBzkEvPrg7sJeFrV6Akp9H7kIcokEoz71EYv-3EKO48Lv2fKJvsOdYoBBa8AsN28NP4Q8Ol82UZzGX6-WGz8mEONFnqfLs7xmOeU1Y0B5wEyATaogAY5stbS48E-KFuUFUR58KHJsfOGTgndp0c5cigpN6VX4F5_gsMElhvQw60=w688-h917-no" width="300px" />
 
+## Printout
+* the resharper shortcuts
+* the labs documentation
+
 # Use Git with different branches so apprentices can demo their code
- 
+After the labs from SpaceBook, Petshop and MovieRental have apprentices present their code in front of the group. Facilitate the discussion and discuss what is good and what could be better (clean code, clean tests, ubiquitous language, ...) .
+This can easily be done when each pair creates a branch from the master branch. On the presenter pc, you can easily checkout the branch from the pair then.
