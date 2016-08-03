@@ -7,6 +7,7 @@ Ask for a list (first name, last name, Email address) of all the attendees and s
 
 ### Agenda 
 * Day 1
+    * ​Daily
     * ​Introduction
     * Scrum and XP Practices
     * Lunch
