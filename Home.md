@@ -1,4 +1,4 @@
-<img src="http://training.profound.eu.com/pluginfile.php/668/course/summary/training.jpg" />
+<img src="http://training.profound.eu.com/pluginfile.php/668/course/summary/training.jpg" align="middle"/>
 
 # Welcome to the XPTraining.NET wiki!
 
