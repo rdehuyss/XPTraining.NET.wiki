@@ -14,3 +14,6 @@
 
 ### During training
 - [ ] Note who followed the training so info can be send
+
+## After training
+- [ ] Send training material to attendees
