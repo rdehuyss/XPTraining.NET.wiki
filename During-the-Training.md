@@ -10,10 +10,13 @@ Create the following charts to collect feedback
 <img src="https://lh3.googleusercontent.com/cNznxEZNLpWgCL-x-LEMK8B-4u0SAZUX4KIRLyeOx7D3rngAHdn_usS1Dds3Czgag0iyqcU8LdbZdsEAizsO80vcYn-fyHQtZWI0o20eUahlFcZ3iQSjt5IwK3wdoiZeCDD5hIS0pbVj9bawRDZJIJ_MyoxGWI6SMuZ8F7-ZPI-P9_SNisq_bFph5gSyFp7hOx_iFRRgfxhDizhYxkA8h8IEerRX7tzMwF9K2kLGiKj0jGpfTjtb1eBpzRDpTvNp4FID7LnWdCZPDqgnbtF8l7kBpphoOQ76ofhRLJEgWIAJft37dNxP4Ay-BVG1CwSSkyQAtSyjzkRqp7ZdKkWNGckQ_MYtNGc2FQ4s9BqSgGngrOm3k90H1woSOY-UOFEGQl-rxZmzMa35pQ1oiYiJTBuwtIduXKDbazOu8XcPZLsIpaHbrdc8ZBzkEvPrg7sJeFrV6Akp9H7kIcokEoz71EYv-3EKO48Lv2fKJvsOdYoBBa8AsN28NP4Q8Ol82UZzGX6-WGz8mEONFnqfLs7xmOeU1Y0B5wEyATaogAY5stbS48E-KFuUFUR58KHJsfOGTgndp0c5cigpN6VX4F5_gsMElhvQw60=w688-h917-no" width="300px" />
 
 ## Printout
-* the resharper shortcuts
+* the [Resharper shortcuts](https://www.jetbrains.com/resharper/docs/ReSharper_DefaultKeymap_VSscheme.pdf)
 * the [Labs](https://github.com/rdehuyss/XPTraining.NET/raw/master/Labs.docx) documentation
 
 # During the training
+## Demo with shortcuts
+When doing live coding, show the magic and the power of the shortcuts!
+
 ## Use Git with different branches so apprentices can demo their code
 After the labs from SpaceBook, Petshop and MovieRental have apprentices present their code in front of the group. Facilitate the discussion and discuss what is good and what could be better (clean code, clean tests, ubiquitous language, ...) .
 This can easily be done when each pair creates a branch from the master branch. On the presenter pc, you can easily checkout the branch from the pair then.
