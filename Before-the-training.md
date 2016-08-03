@@ -23,7 +23,9 @@ Ask for a list (first name, last name, Email address) of all the attendees and s
 
 # Send Room requirements if training is on-site
 
-* ​​We will be pairing and we will need a pc per two developers including Visual Studio (Community Edition is ok), Resharper (Trial license is ok)  and git. Ideally also two monitors per pair
+* ​​We will be pairing and we will need a pc per two developers
+* Make sure all the pc's are identical regarding Setup and that user accounts are working. 
+* Each pc needs **Visual Studio (2013 or 2015)** (Community Edition is ok), **Resharper** (Trial license is ok) and **git**. Ideally also two monitors per pair
 * We won't need TFS but will use GIT. This also means internet access is required.
 * We will need a whiteboard and markers
 * We will need a flip chart
