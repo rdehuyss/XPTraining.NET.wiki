@@ -11,8 +11,9 @@ Create the following charts to collect feedback
 
 ## Printout
 * the resharper shortcuts
-* the labs documentation
+* the [Labs](https://github.com/rdehuyss/XPTraining.NET/raw/master/Labs.docx) documentation
 
-# Use Git with different branches so apprentices can demo their code
+# During the training
+## Use Git with different branches so apprentices can demo their code
 After the labs from SpaceBook, Petshop and MovieRental have apprentices present their code in front of the group. Facilitate the discussion and discuss what is good and what could be better (clean code, clean tests, ubiquitous language, ...) .
 This can easily be done when each pair creates a branch from the master branch. On the presenter pc, you can easily checkout the branch from the pair then.
